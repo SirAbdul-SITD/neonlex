@@ -1,0 +1,54 @@
+# NEONLEX — GOOGLE PLAY STORE LISTING
+# Bundle: com.neonlex.words
+
+APP TITLE
+━━━━━━━━━━━━━━━━━━━━━━━
+NeonLex: Word Scramble Puzzle Game
+
+SHORT DESCRIPTION (80 chars)
+━━━━━━━━━━━━━━━━━━━━━━━
+Hack scrambled letters into words! Matrix-style dark word game with 3,000+ scrambles.
+
+LONG DESCRIPTION
+━━━━━━━━━━━━━━━━━━━━━━━
+💻 NeonLex — Hack the Letters. Own the Words.
+
+The letters are scrambled. The clock is running. Can you hack them fast enough?
+
+NeonLex is the word unscramble game built for those who think fast and type faster. Dark matrix aesthetic, neon green tiles, and 3 electrifying game modes.
+
+🎮 THREE MODES
+🧩 Classic — 21 categories · 100 words per session · fresh every time
+⛓ Chain — each answer's last letter starts the next word
+⚡ Blitz — 60 seconds of pure word hacking chaos
+
+✅ FEATURES
+• 3,000+ words · 21 categories
+• Matrix dark green theme · stunning on OLED
+• Blast tiles for 2x score instantly
+• Streak combos with neon multipliers
+• Hint & Shuffle power-ups
+• 100% offline · No ads · Free forever
+
+Download NeonLex. The matrix awaits. 💻
+
+CATEGORY: Games > Word
+RATING: Everyone (E) · IARC 3+
+PRICING: Free · No IAPs · No Ads
+
+CONTACT
+━━━━━━━━━━━━━━━━━━━━━━━
+Email: support@neonlex.app
+Privacy: https://neonlex.app/privacy
+
+WHAT'S NEW v1.0
+━━━━━━━━━━━━━━━━━━━━━━━
+🎉 Welcome to NeonLex v1.0!
+• Classic, Chain & Blitz modes
+• 3,000+ words · 21 categories
+• Blast tiles · combos · coins
+• 100% offline · no ads · free
+
+DATA SAFETY: No data collected · Local only · Families: YES
+
+BUNDLE: com.neonlex.words · v1.0.0+1 · minSDK 21
